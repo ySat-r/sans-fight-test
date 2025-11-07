@@ -1,0 +1,18 @@
+/* Remove margens e centraliza tudo */
+body {
+    background-color: #111;
+    color: white;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 20px;
+}
+
+/* É aqui que a mágica acontece */
+#gameCanvas {
+    background-color: #000;
+    /* A caixa de batalha do Undertale não é muito grande */
+    width: 640px;
+    height: 480px;
+    /* Uma borda branca, como no jogo */
+    border: 4px solid white;
+}
